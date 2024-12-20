@@ -1,0 +1,1 @@
+In The Proggraming Language Piksel There Are Lots Of Functions. a Function is a Keyword That takes Inputs like Numbers,Strigs and Variables
